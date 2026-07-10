@@ -1,0 +1,26 @@
+{
+  "id": "china",
+  "name": "中国",
+  "nameEn": "China",
+  "emoji": "🇨🇳",
+  "description": "从远古文明到近代变革，用漫画讲述中华五千年历史",
+  "periods": [
+    "shang-zhou",
+    "chunqiu",
+    "zhanguo",
+    "qin",
+    "xi-han",
+    "wang-mang",
+    "dong-han",
+    "san-guo",
+    "wei-jin-nanbeichao",
+    "sui",
+    "tang",
+    "wudai-shiguo",
+    "song",
+    "yuan",
+    "ming",
+    "qing",
+    "modern"
+  ]
+}
